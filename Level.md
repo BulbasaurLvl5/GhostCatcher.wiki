@@ -8,5 +8,6 @@
 * an x and y size
 * an arrray of tile positions
 * a default time
+* completion time
 * star rating
 * target positions
