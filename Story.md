@@ -7,5 +7,5 @@ Death sends you on a series of short missions to different locations, to collect
 # Other options
 
 * a genetically modified mice collecting food in a lab course
-* a platypus collecting pretty rocks
+* a platypus collecting pretty rocks (or some animal that is better at jumping)
 * a duck collecting bread
