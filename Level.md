@@ -15,3 +15,4 @@
 * an 1d arrray of tile positions. 2d arrays are not supported by JSON
 * a default time
 * target positions / dict of target positions and target types (how to access paths?)
+* (identifier for the tileset that should be used?)
