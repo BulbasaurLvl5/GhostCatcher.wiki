@@ -4,10 +4,13 @@
 * when all targets are gone the level is completed
 * a running time
 
-# Data / JSON
+# targets
+* static
+* movement following a path
+* rotating
+
+# level Data / JSON
 * an x and y size
 * an arrray of tile positions
 * a default time
-* completion time
-* star rating
 * target positions
