@@ -10,6 +10,7 @@
 * rotating
 
 # level Data / JSON
+* identifier string / name
 * an x and y size
 * an arrray of tile positions
 * a default time
