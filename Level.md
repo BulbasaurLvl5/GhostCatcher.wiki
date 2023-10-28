@@ -11,7 +11,7 @@
 
 # level Data / JSON
 * identifier string / name
-* an x and y size
-* an arrray of tile positions
+* an x and y size / only width is really needed
+* an 1d arrray of tile positions. 2d arrays are not supported by JSON
 * a default time
-* target positions
+* target positions / dict of target positions and target types (how to access paths?)
