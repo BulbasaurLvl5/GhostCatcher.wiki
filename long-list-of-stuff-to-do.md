@@ -5,7 +5,7 @@
 * second game mode
 * random level generation
 * alternate ghosts
-* longer levels
+* long levels
 * title screen
 * music / sound
 * screen shots of levels to preview
@@ -22,3 +22,7 @@
 * autotiling via code
 * fix first jump fail bug
 * get movement right / try different settings
+* level names
+* options menu
+* dust particles when running / jumping
+* animation / particles when ghost is caught
