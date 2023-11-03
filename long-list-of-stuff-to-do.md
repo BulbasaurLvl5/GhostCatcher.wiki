@@ -27,4 +27,4 @@
 * dust particles when running / jumping
 * animation / particles when ghost is caught
 * a dog
-* 
+* progressivly unlock levels
