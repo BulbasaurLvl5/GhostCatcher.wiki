@@ -28,3 +28,4 @@
 * animation / particles when ghost is caught
 * a dog
 * progressivly unlock levels
+* add scrollbar to level selection
