@@ -7,8 +7,18 @@
 * alternate ghosts
 * longer levels
 * title screen
-* sound
+* music / sound
 * screen shots of levels to preview
 * ghost runs (haha.)
 * moving platforms
-* 
+* fix camera view bug at start of mission
+* fix save game not accessable bug
+* display more information in level scene: sum of best time, total number of ghosts caught...
+* dialog system with death
+* achievements
+* different biomes / tilesets
+* add Ghostcounter UI in mission
+* star rating
+* autotiling via code
+* fix first jump fail bug
+* get movement right / try different settings
