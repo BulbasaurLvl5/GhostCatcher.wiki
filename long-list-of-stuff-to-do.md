@@ -1,7 +1,7 @@
 * 1 custom key mappings
 * 1 levels:
- 1. moving ghosts: rotating and following path
- 2. chasing ghosts ("second" game mode)
+   1. moving ghosts: rotating and following path
+   2. chasing ghosts ("second" game mode)
 
 
 * alternate ghosts
