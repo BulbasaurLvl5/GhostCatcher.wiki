@@ -37,10 +37,10 @@
 * progressivly unlocking levels
 
 # maybe skip these
-* 3 level editor
-* 3 random level generation
-* 3 screen shots of levels to preview
-* 3 ghost runs (haha.)
-* 3 display more information in level scene: sum of best time, total number of ghosts caught...
-* 3 achievements
-* 3 different biomes (try different colors for it) / tilesets / level names
+* level editor
+* random level generation
+* screen shots of levels to preview
+* ghost runs (haha.)
+* display more information in level scene: sum of best time, total number of ghosts caught...
+* achievements
+* different biomes (try different colors for it) / tilesets / level names
