@@ -1,9 +1,10 @@
-* level editor
-* custom key mappings
-* moving ghosts: rotating and following path
-* main character sprite(s)
-* second game mode
-* random level generation
+* 1 custom key mappings
+
+* levels:
+ - 1 moving ghosts: rotating and following path
+ - 1 chasing ghosts ("second" game mode)
+
+
 * alternate ghosts
 * long levels
 * title screen
@@ -29,3 +30,8 @@
 * a dog
 * progressivly unlock levels
 * add scrollbar to level selection
+
+* 2 main character sprite(s)
+
+* 3 level editor
+* 3 random level generation
