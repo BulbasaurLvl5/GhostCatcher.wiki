@@ -1,16 +1,16 @@
 # Do immidiatly
-* 1 custom key mappings
-* 1 levels:
+* custom key mappings
+* levels:
    1. moving ghosts: rotating and following path
    2. chasing ghosts ("second" game mode)
    3. long levels
    4. moving platforms
    5. add scrollbar to level selection
-* 1 wall grabbing / jumping
+* wall grabbing / jumping
    1. auto-sticking
    2. button press
    3. directional input
-* 1 options menu
+* options menu
    1. volume
    2. resolution
    3. full screen / windowed mode
@@ -18,7 +18,7 @@
    5. brightness
 * 1 a dog and or a cat
    1. petting it
----
+# Do it after the prototype
 * 2 main character sprite(s)
 * 2 particles
    1. dust when running
@@ -34,7 +34,7 @@
 * 2 star rating
 * 2 get movement right / try different settings
 * 2 progressivly unlocking levels
----
+# maybe skip these
 * 3 level editor
 * 3 random level generation
 * 3 screen shots of levels to preview
