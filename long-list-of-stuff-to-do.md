@@ -18,22 +18,24 @@
    5. brightness
 * 1 a dog and or a cat
    1. petting it
+
 # Do it after the prototype
-* 2 main character sprite(s)
-* 2 particles
+* main character sprite(s)
+* particles
    1. dust when running
    2. ghost caught
-* 2 alternate ghost sprites
-* 2 title screen
-* 2 music
-* 2 sound
-* 2 dialog system with death
+* alternate ghost sprites
+* title screen
+* music
+* sound
+* dialog system with death
    1. story mode
    2. menu option
    3. interactable character in level
-* 2 star rating
-* 2 get movement right / try different settings
-* 2 progressivly unlocking levels
+* star rating
+* get movement right / try different settings
+* progressivly unlocking levels
+
 # maybe skip these
 * 3 level editor
 * 3 random level generation
