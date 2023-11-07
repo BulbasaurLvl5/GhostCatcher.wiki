@@ -44,3 +44,8 @@
 * display more information in level scene: sum of best time, total number of ghosts caught...
 * achievements
 * different biomes (try different colors for it) / tilesets / level names
+
+# publishing
+* itch.io for free
+* steam for 3-5 bucks
+* FOSS demo
