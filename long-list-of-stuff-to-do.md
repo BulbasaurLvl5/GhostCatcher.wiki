@@ -1,3 +1,4 @@
+# Do immidiatly
 * 1 custom key mappings
 * 1 levels:
    1. moving ghosts: rotating and following path
