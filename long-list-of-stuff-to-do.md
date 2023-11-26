@@ -1,6 +1,6 @@
 # Do immidiatly
 * custom key mappings
-* levels:
+* levels: create 15 levels
    1. moving ghosts: rotating and following path
    2. chasing ghosts ("second" game mode)
    3. long levels
