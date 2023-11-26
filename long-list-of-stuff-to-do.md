@@ -44,6 +44,7 @@
 * display more information in level scene: sum of best time, total number of ghosts caught...
 * achievements
 * different biomes (try different colors for it) / tilesets / level names
+* directional indicator for ghost position at the edge of the screen
 
 # publishing
 * itch.io for free
