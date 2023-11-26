@@ -16,7 +16,7 @@
    3. full screen / windowed mode
    4. contrast
    5. brightness
-* 1 a dog and or a cat
+* a dog and or a cat
    1. petting it
 
 # Do it after the prototype
