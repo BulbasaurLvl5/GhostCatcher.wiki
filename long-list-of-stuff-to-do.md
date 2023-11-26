@@ -5,7 +5,7 @@
    2. chasing ghosts ("second" game mode)
    3. long levels
    4. moving platforms
-   5. add scrollbar to level selection
+   5. ~~add scrollbar to level selection~~
 * wall grabbing / jumping
    1. auto-sticking
    2. button press
