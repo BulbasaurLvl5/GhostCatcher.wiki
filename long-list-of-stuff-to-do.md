@@ -6,10 +6,10 @@
    3. long levels
    4. moving platforms
    5. ~~add scrollbar to level selection~~
-* ~~wall grabbing / jumping
-   1. auto-sticking
-   2. button press
-   3. directional input~~
+* ~~wall grabbing / jumping~~
+   1. ~~auto-sticking~~
+   2. ~~button press~~
+   3. ~~directional input~~
 * options menu
    1. volume
    2. resolution
