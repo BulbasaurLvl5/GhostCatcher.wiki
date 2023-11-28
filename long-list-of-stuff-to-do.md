@@ -1,7 +1,7 @@
 # Do immidiatly
 * custom key mappings
 * controller support for menu
-* levels (8/15):
+* levels (9/15):
    1. moving ghosts: rotating and following path
    2. chasing ghosts ("second" game mode) - player follow script
    3. long levels
