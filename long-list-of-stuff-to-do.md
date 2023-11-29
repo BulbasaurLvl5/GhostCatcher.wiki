@@ -41,6 +41,7 @@
    1. story mode
    2. menu option
    3. interactable character in level
+   4. special levels
 * star rating
 * get movement right / try different settings
 * progressivly unlocking levels
