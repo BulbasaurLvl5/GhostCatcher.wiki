@@ -11,6 +11,10 @@
    1. ~~auto-sticking~~
    2. ~~button press~~
    3. ~~directional input~~
+* title screen / main menu
+   1. level selection
+   2. options
+   3. quit
 * options menu
    1. volume
    2. resolution
@@ -31,7 +35,6 @@
    1. dust when running
    2. ghost caught
 * alternate ghost sprites
-* title screen
 * music
 * sound
 * dialog system with death
