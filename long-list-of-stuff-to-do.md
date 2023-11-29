@@ -17,6 +17,11 @@
    3. full screen / windowed mode
    4. contrast
    5. brightness
+* retry menu
+   1. retry
+   2. level selection
+   3. main
+   4. quit
 * a dog and or a cat
    1. petting it
 
