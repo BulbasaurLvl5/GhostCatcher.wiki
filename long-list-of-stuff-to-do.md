@@ -42,6 +42,7 @@
    2. menu option
    3. interactable character in level
    4. special levels
+   5. make him comment after each level. comment will be taken from list with a score choosing the comment. score is calculated by: rating, attempts, time, total time, lvl, ...
 * star rating
 * get movement right / try different settings
 * progressivly unlocking levels
