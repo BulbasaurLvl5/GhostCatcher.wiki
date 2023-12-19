@@ -28,12 +28,12 @@
       3. music
       4. UI
    3. controlls
-
 * ~~retry menu~~
    1. ~~retry~~
    2. ~~level selection~~
    3. ~~main~~
    4. ~~quit~~
+* back button to level selection
 * a dog and or a cat
    1. petting it
 
