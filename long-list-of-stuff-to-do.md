@@ -23,6 +23,10 @@
       4. contrast
       5. brightness
    2. Audio
+      1. Master
+      2. Effect
+      3. music
+      4. UI
    3. controlls
 
 * ~~retry menu~~
