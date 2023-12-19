@@ -1,4 +1,4 @@
-# Do immidiatly
+# Do immidiatly / Tech demo level
 * custom key mappings
 * controller support for menu
 * levels (9/15):
@@ -11,25 +11,29 @@
    1. ~~auto-sticking~~
    2. ~~button press~~
    3. ~~directional input~~
-* title screen / main menu
-   1. level selection
-   2. options
-   3. quit
-* options menu
-   1. volume
-   2. resolution
-   3. full screen / windowed mode
-   4. contrast
-   5. brightness
-* retry menu
-   1. retry
-   2. level selection
-   3. main
-   4. quit
+* ~~title screen / main menu~~
+   1. ~~level selection~~
+   2. ~~options~~
+   3. ~~quit~~
+* ~~options menu~~
+   1. ~~video~~
+      1. ~~vsync~~
+      2. ~~window mode~~
+      3. ~~resolution~~
+      4. contrast
+      5. brightness
+   2. Audio
+   3. controlls
+
+* ~~retry menu~~
+   1. ~~retry~~
+   2. ~~level selection~~
+   3. ~~main~~
+   4. ~~quit~~
 * a dog and or a cat
    1. petting it
 
-# Do it after the prototype
+# Do it after the prototype / demo level
 * main character sprite(s)
 * particles
    1. dust when running
