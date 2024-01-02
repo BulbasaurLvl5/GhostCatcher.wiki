@@ -67,5 +67,3 @@
 
 # publishing
 * itch.io for free
-* steam for 3-5 bucks
-* FOSS demo
