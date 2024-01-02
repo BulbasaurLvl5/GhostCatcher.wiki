@@ -41,12 +41,12 @@
    2. ghost caught
 * tile map
 * more sprites
- - interial / indoors background (partly covering background)
- - lighthouse
- - hills / mountains
- - buildings, church, small, big,...
- - trees (spooky)
- - moon, clouds
+   - interial / indoors background (partly covering background)
+   - lighthouse
+   - hills / mountains
+   - buildings, church, small, big,...
+   - trees (spooky)
+   - moon, clouds
 * star rating 1-3
 * get movement right / try different settings
 
