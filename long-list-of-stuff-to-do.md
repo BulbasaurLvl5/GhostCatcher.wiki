@@ -31,33 +31,42 @@
    3. ~~main~~
    4. ~~quit~~
 * ~~back button to level selection~~
-* a dog and or a cat
-   1. petting it
 
 # first playtest
-
-# Do it after the prototype / demo level
-* main character sprite(s)
-* levels:
-   1. moving ghosts: rotating and following path
-   2. chasing ghosts ("second" game mode) - player follow script
+* three tracks as background to audio manager
+* audio bus for: UI, music, effect
+* music / sound
 * particles
    1. dust when running
    2. ghost caught
-* alternate ghost sprites
-* music
-* sound
-* dialog system with death
-   1. story mode
-   2. menu option
-   3. interactable character in level
-   4. special levels
-   5. make him comment after each level. comment will be taken from list with a score choosing the comment. score is calculated by: rating, attempts, time, total time, lvl, ...
-* star rating
+* tile map
+* more sprites
+ - interial / indoors background (partly covering background)
+ - lighthouse
+ - hills / mountains
+ - buildings, church, small, big,...
+ - trees (spooky)
+ - moon, clouds
+* star rating 1-3
 * get movement right / try different settings
-* progressivly unlocking levels
+
+# Do it after the prototype / demo level
+* ~~main character sprite(s)~~
+* levels:
+   1. moving ghosts: rotating and following path
+   2. chasing ghosts ("second" game mode) - player follow script
+* alternate ghost sprites
+* dialog system with death - 12feet will do a sketch
+   1. story mode?
+   2. menu option?
+   3. interactable character in level?
+   4. special levels?
+   5. make him comment after each level? (comment will be taken from list with a score choosing the comment. score is calculated by: rating, attempts, time, total time, lvl)
 
 # maybe skip these
+* progressivly unlocking levels
+* a dog and or a cat
+   1. petting it
 * level editor
 * random level generation
 * screen shots of levels to preview
