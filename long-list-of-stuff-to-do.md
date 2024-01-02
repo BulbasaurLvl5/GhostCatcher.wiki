@@ -1,7 +1,8 @@
 # Do immidiatly / Tech demo level
-* custom key mappings
-* controller support for menu
-* levels (9/15):
+* ~~custom key mappings~~
+* ~~controller support for menu~~
+* custom key mappings for menu
+* levels (11/15):
    1. moving ghosts: rotating and following path
    2. chasing ghosts ("second" game mode) - player follow script
    3. long levels
@@ -20,20 +21,18 @@
       1. ~~vsync~~
       2. ~~window mode~~
       3. ~~resolution~~
-      4. contrast
-      5. brightness
    2. Audio
       1. Master
       2. Effect
       3. music
       4. UI
-   3. controlls
+   3. ~~controlls~~
 * ~~retry menu~~
    1. ~~retry~~
    2. ~~level selection~~
    3. ~~main~~
    4. ~~quit~~
-* back button to level selection
+* ~~back button to level selection~~
 * a dog and or a cat
    1. petting it
 
