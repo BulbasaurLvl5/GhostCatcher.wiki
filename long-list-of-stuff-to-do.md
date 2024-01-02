@@ -5,8 +5,9 @@
 * levels (11/15):
    1. moving ghosts: rotating and following path
    2. chasing ghosts ("second" game mode) - player follow script
-   4. moving platforms
-   5. ~~add scrollbar to level selection~~
+   3. moving platforms
+   4. ~~add scrollbar to level selection~~
+   5. levels about 20-30s but max 60s
 * ~~wall grabbing / jumping~~
    1. ~~auto-sticking~~
    2. ~~button press~~
