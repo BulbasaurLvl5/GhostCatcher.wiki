@@ -3,8 +3,6 @@
 * ~~controller support for menu~~
 * custom key mappings for menu
 * levels (11/15):
-   1. moving ghosts: rotating and following path
-   2. chasing ghosts ("second" game mode) - player follow script
    3. moving platforms
    4. ~~add scrollbar to level selection~~
    5. levels about 20-30s but max 60s
@@ -40,6 +38,9 @@
 
 # Do it after the prototype / demo level
 * main character sprite(s)
+* levels:
+   1. moving ghosts: rotating and following path
+   2. chasing ghosts ("second" game mode) - player follow script
 * particles
    1. dust when running
    2. ghost caught
