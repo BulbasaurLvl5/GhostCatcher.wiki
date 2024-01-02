@@ -5,7 +5,6 @@
 * levels (11/15):
    1. moving ghosts: rotating and following path
    2. chasing ghosts ("second" game mode) - player follow script
-   3. long levels
    4. moving platforms
    5. ~~add scrollbar to level selection~~
 * ~~wall grabbing / jumping~~
