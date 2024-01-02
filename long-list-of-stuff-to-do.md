@@ -3,9 +3,9 @@
 * ~~controller support for menu~~
 * custom key mappings for menu
 * levels (11/15):
-   3. moving platforms
-   4. ~~add scrollbar to level selection~~
-   5. levels about 20-30s but max 60s
+   1. moving platforms
+   2. ~~add scrollbar to level selection~~
+   3. levels about 20-30s but max 60s
 * ~~wall grabbing / jumping~~
    1. ~~auto-sticking~~
    2. ~~button press~~
