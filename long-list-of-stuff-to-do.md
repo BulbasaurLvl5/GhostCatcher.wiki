@@ -41,7 +41,7 @@
    2. ghost caught
 * tile map
 * more sprites
-* ~~star rating 1-3 ~~
+* ~~star rating 1-3~~
 * get movement right / try different settings
 
 # Do it after the prototype / demo level
@@ -58,9 +58,8 @@
    5. make him comment after each level? (comment will be taken from list with a score choosing the comment. score is calculated by: rating, attempts, time, total time, lvl)
 
 # maybe skip these
-* progressivly unlocking levels
-* a dog and or a cat
-   1. petting it
+* ~~progressivly unlocking levels~~
+* ~~a dog and or a cat~~
 * level editor
 * random level generation
 * screen shots of levels to preview
